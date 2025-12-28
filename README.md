@@ -4,7 +4,7 @@ An interactive 3D website visualizing the taxonomy and analysis from the paper *
 
 Built with **React**, **Three.js**, and **Tailwind CSS**.
 
-![Preview](https://i.imgur.com/your-preview-image.png)
+![Preview](public/preview.png)
 
 ## ✨ Features
 
